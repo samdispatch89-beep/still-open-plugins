@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "still-open-plugins",
+  "description": "Still Open's own Claude Code plugins for documentary video production.",
+  "owner": { "name": "Still Open" },
+  "plugins": [
+    {
+      "name": "cinematic-documentary-shorts",
+      "description": "Vertical 30-60 second cinematic documentary Shorts (9:16), rendered in the cloud with free tools.",
+      "source": "./cinematic-documentary-shorts",
+      "category": "video"
+    }
+  ]
+}
